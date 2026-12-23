@@ -1,0 +1,47 @@
+{
+ "Update OddGlue Threads?": [
+  "Update OddGlue Threads?",
+  "要更新 OddGlue Threads 嗎？",
+  "อัปเดต OddGlue Threads ไหมครับ"
+ ],
+ "Update": [
+  "Update",
+  "更新",
+  "อัปเดต"
+ ],
+ "Not now": [
+  "Not now",
+  "先不用",
+  "ไว้ก่อน"
+ ],
+ "Current version": [
+  "Current version",
+  "目前版本",
+  "เวอร์ชันที่ใช้อยู่"
+ ],
+ "Latest version": [
+  "Latest version",
+  "最新版本",
+  "เวอร์ชันล่าสุด"
+ ],
+ "Release date": [
+  "Release date",
+  "發布日期",
+  "วันที่เผยแพร่"
+ ],
+ "What’s new": [
+  "What’s new",
+  "這次改了什麼",
+  "มีอะไรใหม่"
+ ],
+ "New version available": [
+  "New version available",
+  "有新版本囉",
+  "มีเวอร์ชันใหม่แล้ว"
+ ],
+ "Preview build": [
+  "Preview build",
+  "發行前測試版",
+  "รุ่นทดสอบก่อนเปิดตัว"
+ ]
+}

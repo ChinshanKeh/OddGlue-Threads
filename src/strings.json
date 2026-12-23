@@ -1,0 +1,16 @@
+{
+ "badLink":["Copy a Threads post link first, or share the post to OddGlue Threads.","先複製脆的貼文連結，或直接把貼文分享到 OddGlue Threads。","คัดลอกลิงก์โพสต์ Threads ก่อน หรือแชร์โพสต์มาที่ OddGlue Threads ได้เลย"],
+ "network":["Threads did not load. Check your connection and try again.","Threads 沒有載入，請檢查網路後再試一次。","โหลด Threads ไม่ได้ ลองเช็กอินเทอร์เน็ตแล้วลองใหม่อีกครั้ง"],
+ "noMedia":["This post has no photos or videos to save.","這則貼文沒有可以儲存的照片或影片。","โพสต์นี้ไม่มีรูปหรือวิดีโอให้บันทึก"],
+ "signInFirst":["Sign in to Threads to open this post. Tap Close when you are done and the download continues.","這則貼文要登入才看得到。登入 Threads 後關閉登入頁，就會繼續下載。","โพสต์นี้ต้องเข้าสู่ระบบก่อนถึงจะดูได้ เข้าสู่ระบบ Threads แล้วปิดหน้านั้น ระบบจะโหลดต่อให้เอง"],
+ "noAccess":["This account cannot open the post. If another account can, switch to it on the next page.","目前登入的帳號看不到這則貼文。如果其他帳號看得到，請在下一頁切換帳號。","บัญชีที่ใช้อยู่ดูโพสต์นี้ไม่ได้ ถ้ามีบัญชีอื่นที่ดูได้ สลับบัญชีในหน้าถัดไปได้เลย"],
+ "openLogin":["Open Threads","開啟 Threads","เปิด Threads"],
+ "cancel":["Cancel","取消","ยกเลิก"],
+ "nth":["Item {n}: ","第 {n} 個：","รายการที่ {n}: "],
+ "lower":["The {hd} version could not be finished, so the {p} version was saved.","{hd} 沒有轉檔成功，已改存 {p} 版本。","แปลงไฟล์ {hd} ไม่สำเร็จ เลยบันทึกเวอร์ชัน {p} ให้แทน"],
+ "videoLost":["The video was not saved.","影片沒有存成功。","บันทึกวิดีโอไม่สำเร็จ"],
+ "photoLost":["The photo was not saved.","照片沒有存成功。","บันทึกรูปไม่สำเร็จ"],
+ "mobileOnly":["Threads only offered its mobile version this time, so the video is not in full 1080p.","Threads 這次只提供手機版畫質，影片可能不到 1080p。","รอบนี้ Threads ให้มาแค่เวอร์ชันมือถือ วิดีโออาจไม่ถึง 1080p"],
+ "crash":["Something went wrong while reading the post.","讀取貼文時發生錯誤。","เกิดข้อผิดพลาดระหว่างอ่านโพสต์"],
+ "silent":["Scriptable did not answer. Make sure Scriptable and a-Shell mini are installed, then try again.","Scriptable 沒有回應。請確認已安裝 Scriptable 和 a-Shell mini，再試一次。","Scriptable ไม่ตอบกลับ เช็กว่าติดตั้ง Scriptable และ a-Shell mini แล้ว จากนั้นลองใหม่"]
+}
