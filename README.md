@@ -24,7 +24,7 @@ Install two free apps from the App Store:
 - **[Scriptable](https://apps.apple.com/app/scriptable/id1405459188)** reads the post and holds your Threads login.
 - **[a-Shell mini](https://apps.apple.com/app/a-shell-mini/id1543537943)** converts the video on your iPhone.
 
-Then pick your language: [English](https://github.com/ChinshanKeh/OddGlue-Threads/releases/download/v1.0/OddGlue-Threads-EN.shortcut) · [繁體中文](https://github.com/ChinshanKeh/OddGlue-Threads/releases/download/v1.0/OddGlue-Threads-zh-TW.shortcut) · [ภาษาไทย](https://github.com/ChinshanKeh/OddGlue-Threads/releases/download/v1.0/OddGlue-Threads-TH.shortcut)
+Then pick your language: [English](https://github.com/ChinshanKeh/OddGlue-Threads/releases/download/v1.1.0/OddGlue-Threads-EN.shortcut) · [繁體中文](https://github.com/ChinshanKeh/OddGlue-Threads/releases/download/v1.1.0/OddGlue-Threads-zh-TW.shortcut) · [ภาษาไทย](https://github.com/ChinshanKeh/OddGlue-Threads/releases/download/v1.1.0/OddGlue-Threads-TH.shortcut)
 
 ### How to use
 
@@ -82,7 +82,7 @@ Please save only what you are allowed to keep, and respect the people who made i
 - **[Scriptable](https://apps.apple.com/app/scriptable/id1405459188)**：讀取貼文，並保存你的 Threads 登入狀態。
 - **[a-Shell mini](https://apps.apple.com/app/a-shell-mini/id1543537943)**：在 iPhone 上轉檔。
 
-再選你習慣的語言：[English](https://github.com/ChinshanKeh/OddGlue-Threads/releases/download/v1.0/OddGlue-Threads-EN.shortcut) · [繁體中文](https://github.com/ChinshanKeh/OddGlue-Threads/releases/download/v1.0/OddGlue-Threads-zh-TW.shortcut) · [ภาษาไทย](https://github.com/ChinshanKeh/OddGlue-Threads/releases/download/v1.0/OddGlue-Threads-TH.shortcut)
+再選你習慣的語言：[English](https://github.com/ChinshanKeh/OddGlue-Threads/releases/download/v1.1.0/OddGlue-Threads-EN.shortcut) · [繁體中文](https://github.com/ChinshanKeh/OddGlue-Threads/releases/download/v1.1.0/OddGlue-Threads-zh-TW.shortcut) · [ภาษาไทย](https://github.com/ChinshanKeh/OddGlue-Threads/releases/download/v1.1.0/OddGlue-Threads-TH.shortcut)
 
 ### 怎麼用
 
@@ -140,7 +140,7 @@ Please save only what you are allowed to keep, and respect the people who made i
 - **[Scriptable](https://apps.apple.com/app/scriptable/id1405459188)** อ่านโพสต์และเก็บสถานะการเข้าสู่ระบบ Threads
 - **[a-Shell mini](https://apps.apple.com/app/a-shell-mini/id1543537943)** แปลงวิดีโอบน iPhone
 
-แล้วเลือกภาษาที่ถนัด: [English](https://github.com/ChinshanKeh/OddGlue-Threads/releases/download/v1.0/OddGlue-Threads-EN.shortcut) · [繁體中文](https://github.com/ChinshanKeh/OddGlue-Threads/releases/download/v1.0/OddGlue-Threads-zh-TW.shortcut) · [ภาษาไทย](https://github.com/ChinshanKeh/OddGlue-Threads/releases/download/v1.0/OddGlue-Threads-TH.shortcut)
+แล้วเลือกภาษาที่ถนัด: [English](https://github.com/ChinshanKeh/OddGlue-Threads/releases/download/v1.1.0/OddGlue-Threads-EN.shortcut) · [繁體中文](https://github.com/ChinshanKeh/OddGlue-Threads/releases/download/v1.1.0/OddGlue-Threads-zh-TW.shortcut) · [ภาษาไทย](https://github.com/ChinshanKeh/OddGlue-Threads/releases/download/v1.1.0/OddGlue-Threads-TH.shortcut)
 
 ### วิธีใช้
 
