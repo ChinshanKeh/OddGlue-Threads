@@ -64,6 +64,8 @@ Public posts need no login. Sensitive or private posts use your own Threads acco
 
 Please save only what you are allowed to keep, and respect the people who made it.
 
+If it helps you, a star ⭐ is appreciated.
+
 ---
 
 ## 中文
@@ -122,6 +124,8 @@ Please save only what you are allowed to keep, and respect the people who made i
 
 請只儲存你有權保留的內容，也請尊重創作者。
 
+好用的话，欢迎点个 Star ⭐ 支持一下。
+
 ---
 
 ## ภาษาไทย
@@ -179,6 +183,8 @@ Please save only what you are allowed to keep, and respect the people who made i
 **ต่อไปจะเก็บเงินไหม?** ไม่เก็บ
 
 เซฟเฉพาะสิ่งที่คุณมีสิทธิ์เก็บ และให้เกียรติเจ้าของผลงานด้วยนะครับ
+
+ถ้าใช้แล้วชอบ ฝากกดดาว ⭐ ให้หน่อยนะครับ
 
 ---
 
